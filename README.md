@@ -52,6 +52,7 @@ Desktop application that displays real-time match data from major European compe
 
 ## 🏆 Recent Achievements
 
+- **IBM Product Manager Professional Certificate** 7-course specialisation in Product Management (Coursera)
 - **150% increase** in user engagement through strategic campaign development at House of Sunny
 - **Adobe InDesign Certified** in Print & Digital Publication
 - **Python for Everybody Specialisation** - University of Michigan (Coursera)
